@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001335-A7AC-TriangleGoodnessThresholdWithinBrandtsWindow",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "eff29c39fe7b6d2724c20ab963eed15eec75607fd5acedec0584e3bbb79a4546",
+      "source": {
+        "revision": "30f8f710e28fbb4d3c1565608ed357ed14dce85d",
+        "path": "README.md",
+        "sha256": "c6aa32db3e40c73ee1fcf4ffc728e6ddef256761a57023aade2356cf0fc1c154",
+        "authors": [
+          "Stephan Brandt"
+        ],
+        "locator": "Section 2, printed page 4, the sentence beginning ‘The author would expect’ in the opening paragraph. The threshold is defined at the end of page 3.",
+        "prior_credit": "Brandt stated this two-sided conjecture and proved a weaker linear upper bound in the same preprint. A later preprint by Kataria reports an eventual upper bound that would imply the upper side."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there an integer $N$ such that for every integer $n\\ge N$ with $n\\ge2$ the threshold satisfies $$2n<F(n)<6n\\,?$$",
+          "title": "Brandt’s conjectured bounds for the triangle-goodness threshold",
+          "value": "Records the same two strict bounds with a single sufficiently-large quantifier, so progress on either bound can be compared with the full conjecture."
+        },
+        "zh": {
+          "statement": "是否存在整数 $N$，使每个满足 $n\\ge N$ 且 $n\\ge2$ 的整数 $n$ 都有 $$2n<F(n)<6n\\,?$$",
+          "title": "Brandt 关于三角形良图全称阈值的双侧界猜想",
+          "value": "用同一个“充分大”量词固定两条严格不等式，使单侧进展可以与完整猜想对照。"
+        }
+      }
+    }
+  }
 }
